@@ -1,0 +1,156 @@
+2025-11-13 19:40:18.025 [main] INFO  c.e.demo.EmployeeDemoApplication - Starting EmployeeDemoApplication using Java 21.0.2 with PID 13076 (C:\PersonalDocs\SpringBootDemo\target\classes started by NB2 in C:\PersonalDocs\SpringBootDemo)
+2025-11-13 19:40:18.027 [main] DEBUG c.e.demo.EmployeeDemoApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-11-13 19:40:18.028 [main] INFO  c.e.demo.EmployeeDemoApplication - No active profile set, falling back to 1 default profile: "default"
+2025-11-13 19:40:19.487 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-13 19:40:19.620 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 110 ms. Found 2 JPA repository interfaces.
+2025-11-13 19:40:20.909 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-11-13 19:40:21.003 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-11-13 19:40:21.019 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-11-13 19:40:21.019 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-11-13 19:40:21.206 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-11-13 19:40:21.206 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3117 ms
+2025-11-13 19:40:21.295 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-11-13 19:40:21.955 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2025-11-13 19:40:21.957 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-11-13 19:40:21.974 [main] INFO  o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2025-11-13 19:40:22.182 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-13 19:40:22.291 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-11-13 19:40:22.353 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-11-13 19:40:22.922 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-13 19:40:23.011 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-13 19:40:24.977 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-13 19:40:25.048 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-13 19:40:25.712 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-13 19:40:25.728 [main] INFO  c.e.demo.config.SecurityConfig - Creating in-memory user details service
+2025-11-13 19:40:25.960 [main] INFO  c.e.demo.config.SecurityConfig - Created users - user (ROLE_USER), admin (ROLE_ADMIN)
+2025-11-13 19:40:26.106 [main] INFO  c.e.demo.config.SecurityConfig - Configuring Spring Security with Basic Authentication
+2025-11-13 19:40:26.550 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@13fad0c7, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@24fb8317, org.springframework.security.web.context.SecurityContextHolderFilter@4babe06f, org.springframework.security.web.header.HeaderWriterFilter@543a7605, org.springframework.web.filter.CorsFilter@6d2f910b, org.springframework.security.web.authentication.logout.LogoutFilter@6334c0d8, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@560c3758, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@19ee0a2f, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@28796d0e, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@f451970, org.springframework.security.web.session.SessionManagementFilter@1ee126de, org.springframework.security.web.access.ExceptionTranslationFilter@69e736bf, org.springframework.security.web.access.intercept.AuthorizationFilter@ce8b59e]
+2025-11-13 19:40:26.933 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-11-13 19:40:26.978 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/api'
+2025-11-13 19:40:26.994 [main] INFO  c.e.demo.EmployeeDemoApplication - Started EmployeeDemoApplication in 10.052 seconds (process running for 10.922)
+2025-11-13 19:40:26.997 [main] INFO  c.e.demo.EmployeeDemoApplication - Application started successfully on port 8080
+2025-11-13 19:40:49.136 [main] INFO  c.e.demo.EmployeeDemoApplication - Starting EmployeeDemoApplication using Java 21.0.2 with PID 7932 (C:\PersonalDocs\SpringBootDemo\target\classes started by NB2 in C:\PersonalDocs\SpringBootDemo)
+2025-11-13 19:40:49.136 [main] DEBUG c.e.demo.EmployeeDemoApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-11-13 19:40:49.136 [main] INFO  c.e.demo.EmployeeDemoApplication - No active profile set, falling back to 1 default profile: "default"
+2025-11-13 19:40:50.036 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-13 19:40:50.117 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 66 ms. Found 2 JPA repository interfaces.
+2025-11-13 19:40:50.894 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-11-13 19:40:50.917 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-11-13 19:40:50.923 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-11-13 19:40:50.925 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-11-13 19:40:51.035 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-11-13 19:40:51.035 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1815 ms
+2025-11-13 19:40:51.084 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-11-13 19:40:51.450 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2025-11-13 19:40:51.466 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-11-13 19:40:51.496 [main] INFO  o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2025-11-13 19:40:51.809 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-13 19:40:51.928 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-11-13 19:40:51.998 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-11-13 19:40:52.487 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-13 19:40:52.564 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-13 19:40:53.909 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-13 19:40:53.986 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-13 19:40:54.607 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-13 19:40:54.637 [main] INFO  c.e.demo.config.SecurityConfig - Creating in-memory user details service
+2025-11-13 19:40:54.899 [main] INFO  c.e.demo.config.SecurityConfig - Created users - user (ROLE_USER), admin (ROLE_ADMIN)
+2025-11-13 19:40:55.031 [main] INFO  c.e.demo.config.SecurityConfig - Configuring Spring Security with Basic Authentication
+2025-11-13 19:40:55.304 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@5f7c1de0, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@5cf6ba1c, org.springframework.security.web.context.SecurityContextHolderFilter@46aea9f7, org.springframework.security.web.header.HeaderWriterFilter@7af7c9aa, org.springframework.web.filter.CorsFilter@5cca5ff3, org.springframework.security.web.authentication.logout.LogoutFilter@89ff043, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@272485a6, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@3e3a07ab, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@3f3a529f, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@2fcad739, org.springframework.security.web.session.SessionManagementFilter@2318651f, org.springframework.security.web.access.ExceptionTranslationFilter@705dc1a6, org.springframework.security.web.access.intercept.AuthorizationFilter@1bca9b64]
+2025-11-13 19:40:55.577 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-11-13 19:40:55.593 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2025-11-13 19:40:55.606 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-13 19:40:55.614 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-11-13 19:40:55.618 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-11-13 19:40:55.639 [main] INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-11-13 19:40:55.669 [main] ERROR o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2025-11-13 19:42:28.608 [main] INFO  c.e.demo.EmployeeDemoApplication - Starting EmployeeDemoApplication using Java 21.0.2 with PID 11512 (C:\PersonalDocs\SpringBootDemo\target\classes started by NB2 in C:\PersonalDocs\SpringBootDemo)
+2025-11-13 19:42:28.624 [main] DEBUG c.e.demo.EmployeeDemoApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-11-13 19:42:28.635 [main] INFO  c.e.demo.EmployeeDemoApplication - No active profile set, falling back to 1 default profile: "default"
+2025-11-13 19:42:31.038 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-13 19:42:31.188 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 129 ms. Found 2 JPA repository interfaces.
+2025-11-13 19:42:32.826 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-11-13 19:42:32.846 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-11-13 19:42:32.860 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-11-13 19:42:32.862 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-11-13 19:42:33.120 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-11-13 19:42:33.126 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 4369 ms
+2025-11-13 19:42:33.216 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-11-13 19:42:33.732 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2025-11-13 19:42:33.732 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-11-13 19:42:33.773 [main] INFO  o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2025-11-13 19:42:34.132 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-13 19:42:34.283 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-11-13 19:42:34.410 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-11-13 19:42:35.235 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-13 19:42:35.365 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-13 19:42:38.084 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-13 19:42:38.197 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-13 19:42:39.372 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-13 19:42:39.417 [main] INFO  c.e.demo.config.SecurityConfig - Creating in-memory user details service
+2025-11-13 19:42:39.811 [main] INFO  c.e.demo.config.SecurityConfig - Created users - user (ROLE_USER), admin (ROLE_ADMIN)
+2025-11-13 19:42:40.011 [main] INFO  c.e.demo.config.SecurityConfig - Configuring Spring Security with Basic Authentication
+2025-11-13 19:42:40.470 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@5cca5ff3, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@2fcad739, org.springframework.security.web.context.SecurityContextHolderFilter@3e3a07ab, org.springframework.security.web.header.HeaderWriterFilter@3ec52163, org.springframework.web.filter.CorsFilter@10664c3d, org.springframework.security.web.authentication.logout.LogoutFilter@1f57fa23, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@40b678b3, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@ce8b59e, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@5aa5b3af, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@79a92277, org.springframework.security.web.session.SessionManagementFilter@4718d320, org.springframework.security.web.access.ExceptionTranslationFilter@7af7c9aa, org.springframework.security.web.access.intercept.AuthorizationFilter@508abc74]
+2025-11-13 19:42:40.964 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-11-13 19:42:41.031 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/api'
+2025-11-13 19:42:41.048 [main] INFO  c.e.demo.EmployeeDemoApplication - Started EmployeeDemoApplication in 14.371 seconds (process running for 15.672)
+2025-11-13 19:42:41.048 [main] INFO  c.e.demo.EmployeeDemoApplication - Application started successfully on port 8080
+2025-11-13 19:44:10.311 [main] INFO  c.e.demo.EmployeeDemoApplication - Starting EmployeeDemoApplication using Java 21.0.2 with PID 6168 (C:\PersonalDocs\SpringBootDemo\target\classes started by NB2 in C:\PersonalDocs\SpringBootDemo)
+2025-11-13 19:44:10.314 [main] DEBUG c.e.demo.EmployeeDemoApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-11-13 19:44:10.315 [main] INFO  c.e.demo.EmployeeDemoApplication - No active profile set, falling back to 1 default profile: "default"
+2025-11-13 19:44:11.222 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-13 19:44:11.331 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 83 ms. Found 2 JPA repository interfaces.
+2025-11-13 19:44:12.088 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-11-13 19:44:12.108 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-11-13 19:44:12.111 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-11-13 19:44:12.111 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-11-13 19:44:12.210 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-11-13 19:44:12.211 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1821 ms
+2025-11-13 19:44:12.246 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-11-13 19:44:12.487 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2025-11-13 19:44:12.489 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-11-13 19:44:12.501 [main] INFO  o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2025-11-13 19:44:12.669 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-13 19:44:12.748 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-11-13 19:44:12.808 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-11-13 19:44:13.107 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-13 19:44:13.162 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-13 19:44:14.386 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-13 19:44:14.457 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-13 19:44:15.136 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-13 19:44:15.159 [main] INFO  c.e.demo.config.SecurityConfig - Creating in-memory user details service
+2025-11-13 19:44:15.397 [main] INFO  c.e.demo.config.SecurityConfig - Created users - user (ROLE_USER), admin (ROLE_ADMIN)
+2025-11-13 19:44:15.484 [main] INFO  c.e.demo.config.SecurityConfig - Configuring Spring Security with Basic Authentication
+2025-11-13 19:44:15.711 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@5cf6ba1c, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@5cca5ff3, org.springframework.security.web.context.SecurityContextHolderFilter@267e0ca0, org.springframework.security.web.header.HeaderWriterFilter@208b8425, org.springframework.web.filter.CorsFilter@2fcad739, org.springframework.security.web.authentication.logout.LogoutFilter@4d145177, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@6aed4a23, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@3f3a529f, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@ce8b59e, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@10664c3d, org.springframework.security.web.session.SessionManagementFilter@3f04fb07, org.springframework.security.web.access.ExceptionTranslationFilter@4a45ff31, org.springframework.security.web.access.intercept.AuthorizationFilter@3a61d819]
+2025-11-13 19:44:15.939 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-11-13 19:44:15.983 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/api'
+2025-11-13 19:44:15.984 [main] INFO  c.e.demo.EmployeeDemoApplication - Started EmployeeDemoApplication in 6.566 seconds (process running for 7.358)
+2025-11-13 19:44:15.996 [main] INFO  c.e.demo.EmployeeDemoApplication - Application started successfully on port 8080
+2025-11-13 19:44:28.204 [http-nio-8080-exec-2] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-13 19:44:28.207 [http-nio-8080-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-11-13 19:44:28.210 [http-nio-8080-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2025-11-13 19:44:28.293 [http-nio-8080-exec-2] WARN  o.s.w.s.h.HandlerMappingIntrospector - Cache miss for REQUEST dispatch to '/api/' (previous null). Performing CorsConfiguration lookup. This is logged once only at WARN level, and every time at TRACE.
+2025-11-13 19:44:28.372 [http-nio-8080-exec-2] WARN  o.s.w.s.h.HandlerMappingIntrospector - Cache miss for REQUEST dispatch to '/api/' (previous null). Performing MatchableHandlerMapping lookup. This is logged once only at WARN level, and every time at TRACE.
+2025-11-13 19:55:33.346 [http-nio-8080-exec-1] INFO  c.e.d.controller.EmployeeController - GET /api/employees - Fetching all employees
+2025-11-13 19:55:33.642 [http-nio-8080-exec-1] INFO  c.e.demo.service.EmployeeService - Fetching all employees
+2025-11-13 19:58:47.846 [http-nio-8080-exec-5] INFO  c.e.d.controller.EmployeeController - POST /api/employees - Creating new employee
+2025-11-13 19:58:47.847 [http-nio-8080-exec-5] INFO  c.e.demo.service.EmployeeService - Creating new employee with number: EMP 03
+2025-11-13 19:58:55.173 [http-nio-8080-exec-6] INFO  c.e.d.controller.EmployeeController - GET /api/employees - Fetching all employees
+2025-11-13 19:58:55.174 [http-nio-8080-exec-6] INFO  c.e.demo.service.EmployeeService - Fetching all employees
+2025-11-13 20:07:27.897 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-13 20:07:27.960 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-11-13 20:07:27.968 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
